@@ -81,3 +81,21 @@ PUT URL:http://localhost:3000/clientes/1
     "telefono": "55554444"
 }
 DELETE URL:http://localhost:3000/clientes/1
+
+##Fotos de evidencia de funcionalidad
+
+<img width="501" height="352" alt="Captura de pantalla 2026-07-22 143043" src="https://github.com/user-attachments/assets/dc456f14-7a56-4229-866c-fd077260c842" />
+<img width="470" height="410" alt="Captura de pantalla 2026-07-22 143102" src="https://github.com/user-attachments/assets/971803fd-982f-45f6-a25a-228e143cfc4b" />
+<img width="512" height="465" alt="Captura de pantalla 2026-07-22 143114" src="https://github.com/user-attachments/assets/edd1c011-2820-43ed-8d86-64b0129aa7dc" />
+<img width="510" height="550" alt="Captura de pantalla 2026-07-22 143123" src="https://github.com/user-attachments/assets/721274a8-2342-42c2-8905-7ff87744db06" />
+<img width="660" height="477" alt="Captura de pantalla 2026-07-22 143134" src="https://github.com/user-attachments/assets/ff0736bd-c829-4519-8a26-4f33206edf76" />
+<img width="597" height="520" alt="Captura de pantalla 2026-07-22 143141" src="https://github.com/user-attachments/assets/5b6d7d04-100d-4095-b61f-88fd4f0f08f3" />
+<img width="702" height="726" alt="Captura de pantalla 2026-07-22 143159" src="https://github.com/user-attachments/assets/6ee9fd48-561a-482d-9015-c09989ae9d6d" />
+<img width="745" height="772" alt="Captura de pantalla 2026-07-22 143207" src="https://github.com/user-attachments/assets/18e23297-1d46-424a-948f-2dd32ca6ef33" />
+
+
+
+
+
+
+
