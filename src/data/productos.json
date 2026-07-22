@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1",
+    "nombre": "Laptop Gamer",
+    "descripcion": "Laptop con RTX 4060 y 16GB RAM",
+    "precio": 1200,
+    "stock": 10,
+    "categoria": "Tecnología",
+    "estado": "DISPONIBLE"
+  }
+]
